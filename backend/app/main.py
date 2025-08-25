@@ -6,6 +6,8 @@ from app.db.session import engine
 from app.models import user, analysis as analysis_models, chat as chat_models, journal as journal_models, notification as notification_models
 from app.core.config import settings
 
+import utils.transport
+import utils.session
 # Create tables
 user.Base.metadata.create_all(bind=engine)
 analysis_models.Base.metadata.create_all(bind=engine)
